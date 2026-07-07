@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Local diagnostic reports can contain hostnames, serial numbers and kernel logs.
+reports/*.md
+!reports/.gitkeep
+
+# Editor/OS noise
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
